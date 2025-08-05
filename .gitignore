@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# VS Code workspace files
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and outputs
+*.log
+*.txt
+*.csv
+*.png
+
+# Experiment outputs (based on your screenshots)
+automated*.*
+gain*.*
+upper*.*
+inband.*
+outband.*
+control.txt
+message*.txt
+3minpackets.txt
+data*.csv
+finaldata.txt
+logs*
+*band.txt
+
+# OS and user files
+.DS_Store
+Thumbs.db
+
+# Python environment
+.env
+.venv
+env/
+venv/
+ENV/
